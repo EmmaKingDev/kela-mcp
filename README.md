@@ -13,7 +13,7 @@ AI:  Let me check that for you...
      - Estimated amount: 150-280€/month depending on rent and household size
      - Apply through OmaKela with form AT1
 
-     ⚠️ This is informational only. Verify at kela.fi
+     This is informational only. Verify at kela.fi
 ```
 
 ---
