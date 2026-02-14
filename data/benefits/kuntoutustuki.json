@@ -1,0 +1,106 @@
+{
+  "name_fi": "Kuntoutustuki",
+  "name_en": "Rehabilitation subsidy",
+  "category": "disability",
+  "description": "Temporary disability pension for people whose ability to work is reduced due to illness or injury, and who are undergoing rehabilitation or treatment to restore their work capacity.",
+  "keywords": [
+    "kuntoutustuki",
+    "rehabilitation",
+    "disability",
+    "kuntoutus",
+    "työkyvyttömyys",
+    "temporary disability",
+    "sairaus",
+    "work capacity",
+    "invalidity"
+  ],
+  "eligibility": {
+    "requirements": [
+      "Your ability to work is significantly reduced due to illness or injury",
+      "Your incapacity is expected to last at least one year",
+      "You have a treatment or rehabilitation plan",
+      "Recovery or improvement is expected",
+      "You are aged 16-64"
+    ],
+    "exclusions": [
+      "If incapacity is permanent (disability pension instead)",
+      "If you can do your current or comparable work",
+      "Under 16 or over 64 years old"
+    ],
+    "min_age": 16,
+    "max_age": 64,
+    "medical_requirement": "Doctor's statement confirming reduced work capacity and rehabilitation potential"
+  },
+  "amounts": {
+    "base": 775.70,
+    "calculation_method": "Based on your earnings history. National pension component + possible earnings-related component.",
+    "national_pension_amount": 775.70,
+    "max": 2000,
+    "examples": [
+      {
+        "scenario": "No work history (national pension only)",
+        "estimated_monthly": "€775/month"
+      },
+      {
+        "scenario": "Previous salary €3000/month",
+        "estimated_monthly": "€1200-1500/month"
+      }
+    ],
+    "notes": "Amount depends on your earnings history and whether you have accrued earnings-related pension."
+  },
+  "duration": {
+    "min_months": 12,
+    "max_years": 3,
+    "renewable": true,
+    "notes": "Granted for a fixed period (usually 1 year). Can be extended if rehabilitation continues and recovery is still expected."
+  },
+  "application": {
+    "forms": ["KU101", "KU102"],
+    "documents_needed": [
+      "Medical certificate B (comprehensive medical statement)",
+      "Rehabilitation plan from your doctor or healthcare provider",
+      "Statement from employer about work accommodations attempted",
+      "Work history information"
+    ],
+    "where_to_apply": "OmaKela (online) or Kela office",
+    "processing_time_days": 60,
+    "steps": [
+      "Consult your doctor about your condition and rehabilitation options",
+      "Get a B-certificate (medical statement) from your doctor",
+      "Develop a rehabilitation plan with your healthcare team",
+      "Apply through OmaKela or at Kela office",
+      "Attend Kela's assessment if requested"
+    ],
+    "tips": [
+      "Apply before your sickness allowance (300 days) runs out",
+      "A good rehabilitation plan strengthens your application",
+      "Keep records of all treatments and rehabilitation activities",
+      "Kela may require you to try rehabilitation services"
+    ]
+  },
+  "rehabilitation_support": {
+    "vocational_rehabilitation": "Kela may provide vocational rehabilitation (education, training, work trials)",
+    "rehabilitation_allowance": "Additional allowance during active rehabilitation periods",
+    "notes": "Active participation in rehabilitation is expected"
+  },
+  "transition_paths": {
+    "recovery": "Return to work (full or partial)",
+    "continued_incapacity": "Disability pension (työkyvyttömyyseläke) if condition becomes permanent",
+    "partial_recovery": "Partial disability pension possible"
+  },
+  "work_while_receiving": {
+    "allowed": true,
+    "income_limit": "Can earn up to 40% of previous salary without affecting benefit",
+    "notes": "Part-time work during rehabilitation is often encouraged"
+  },
+  "related_benefits": [
+    "sairauspaivaraha",
+    "tyokyvyttomyyselake",
+    "kuntoutusraha"
+  ],
+  "last_updated": "2025-01-15",
+  "source_urls": [
+    "https://www.kela.fi/kuntoutustuki",
+    "https://www.kela.fi/rehabilitation-subsidy"
+  ]
+}

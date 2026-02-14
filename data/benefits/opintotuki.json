@@ -1,0 +1,103 @@
+{
+  "name_fi": "Opintotuki",
+  "name_en": "Student financial aid",
+  "category": "education",
+  "description": "Financial support for students in Finland, consisting of study grant (opintoraha), housing supplement (asumislisä), and government-guaranteed student loan.",
+  "keywords": [
+    "opintotuki",
+    "student",
+    "study",
+    "opiskelija",
+    "opiskelu",
+    "university",
+    "yliopisto",
+    "ammattikorkeakoulu",
+    "student aid",
+    "study grant",
+    "opintoraha",
+    "opintolaina"
+  ],
+  "eligibility": {
+    "requirements": [
+      "You are enrolled full-time in an eligible educational institution",
+      "You are making sufficient progress in your studies",
+      "Your income stays within the annual limit",
+      "You are a Finnish citizen or have eligible residence status"
+    ],
+    "exclusions": [
+      "Part-time students",
+      "Students receiving other full support (e.g., adult education allowance)",
+      "Those exceeding the maximum study time"
+    ],
+    "min_age": 17,
+    "max_age": 65,
+    "requires_student": true,
+    "income_limits": {
+      "max_annual": 15630,
+      "notes": "Annual income limit for receiving full support (2024). Reduced if earning more."
+    }
+  },
+  "amounts": {
+    "study_grant": {
+      "living_independently": 279.38,
+      "with_parents": 101.74,
+      "notes": "Per month. Higher for students over 18 living independently."
+    },
+    "housing_supplement": {
+      "amount": "Up to 80% of rent, max €210/month",
+      "notes": "Only for students studying abroad or in certain situations. Most students use general housing allowance."
+    },
+    "student_loan_guarantee": {
+      "monthly_max": 650,
+      "notes": "Government guarantees bank loan. Interest subsidies available."
+    },
+    "base": 279.38,
+    "max": 929.38,
+    "calculation_method": "Study grant + housing supplement (if eligible) + student loan. Loan is optional."
+  },
+  "duration": {
+    "max_months_university": 48,
+    "max_months_polytechnic": 45,
+    "notes": "Maximum support time depends on degree. Extensions possible in some cases."
+  },
+  "application": {
+    "forms": ["OT1", "OT2"],
+    "documents_needed": [
+      "Proof of enrollment (usually automatic from institution)",
+      "Rental agreement (for housing supplement)",
+      "Income information if working"
+    ],
+    "where_to_apply": "OmaKela (online)",
+    "processing_time_days": 21,
+    "steps": [
+      "Enroll in your educational institution",
+      "Log in to OmaKela at kela.fi",
+      "Apply for student financial aid (opintotuki)",
+      "Choose whether to apply for student loan guarantee",
+      "Submit application - enrollment is usually verified automatically"
+    ],
+    "tips": [
+      "Apply at the start of your studies - support starts from application month",
+      "Monitor your income to avoid repayment obligations",
+      "You can pause support during months you don't need it"
+    ]
+  },
+  "income_rules": {
+    "annual_limit": 15630,
+    "calculation": "Income earned Jan-Dec is compared against limit based on months receiving support",
+    "excess_repayment": "If you earn too much, you may need to repay some support",
+    "tips": [
+      "Summer work is included in annual income",
+      "You can skip support months to raise your income limit"
+    ]
+  },
+  "related_benefits": [
+    "asumistuki",
+    "ateriatuki"
+  ],
+  "last_updated": "2025-01-15",
+  "source_urls": [
+    "https://www.kela.fi/opintotuki",
+    "https://www.kela.fi/student-financial-aid"
+  ]
+}

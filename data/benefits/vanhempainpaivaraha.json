@@ -1,0 +1,116 @@
+{
+  "name_fi": "Vanhempainpäivärahat",
+  "name_en": "Parental allowances",
+  "category": "family",
+  "description": "Financial support for parents during pregnancy and after the birth or adoption of a child. Includes pregnancy allowance (raskausraha), parental allowance (vanhempainraha), and special allowances.",
+  "keywords": [
+    "vanhempainpäiväraha",
+    "vanhempainraha",
+    "äitiysraha",
+    "isyysraha",
+    "raskausraha",
+    "parental leave",
+    "maternity",
+    "paternity",
+    "pregnancy",
+    "lapsi",
+    "child",
+    "perhe",
+    "family"
+  ],
+  "eligibility": {
+    "requirements": [
+      "You are covered by Finnish social security",
+      "You have lived in Finland for at least 180 days before the due date",
+      "You are the parent or legal guardian of the child",
+      "You are caring for the child (not working during benefit days)"
+    ],
+    "exclusions": [
+      "Working full-time during parental allowance days (partial work possible with partial benefit)",
+      "Child over 2 years old (parental allowance must be used before this)"
+    ],
+    "residence_requirement": "180 days in Finland before due date"
+  },
+  "amounts": {
+    "base": 31.99,
+    "minimum_daily": 31.99,
+    "calculation_method": "Based on annual income. About 70% of daily earnings for most income levels.",
+    "examples": [
+      {
+        "scenario": "Annual income €30,000",
+        "estimated_daily": "€65-75/day"
+      },
+      {
+        "scenario": "Annual income €50,000",
+        "estimated_daily": "€105-115/day"
+      },
+      {
+        "scenario": "No income or very low income",
+        "estimated_daily": "€31.99/day (minimum)"
+      }
+    ]
+  },
+  "benefit_types": {
+    "pregnancy_allowance": {
+      "name_fi": "Raskausraha",
+      "days": 40,
+      "who": "Pregnant person only",
+      "when": "Starts 30-50 days before due date"
+    },
+    "parental_allowance": {
+      "name_fi": "Vanhempainraha",
+      "days_total": 320,
+      "per_parent": "Each parent gets 160 days (can transfer up to 63 days to other parent)",
+      "who": "Both parents",
+      "notes": "Can be used flexibly until child turns 2"
+    },
+    "special_allowances": {
+      "multiple_births": "Additional 84 days per additional child (twins, triplets)",
+      "single_parent": "Gets the other parent's days",
+      "adoption": "Same parental allowance days apply"
+    }
+  },
+  "duration": {
+    "total_days": 360,
+    "breakdown": "40 days pregnancy + 320 days parental (shared)",
+    "must_use_before": "Child turns 2 years old",
+    "flexible_use": "Can be used part-time or split into periods"
+  },
+  "application": {
+    "forms": ["SV9", "SV15"],
+    "documents_needed": [
+      "Certificate of pregnancy from maternity clinic (for pregnancy allowance)",
+      "Child's birth certificate or adoption documents",
+      "Income information (usually retrieved automatically)"
+    ],
+    "where_to_apply": "OmaKela (online)",
+    "processing_time_days": 14,
+    "steps": [
+      "Get a maternity certificate from your clinic (pregnancy week 22+)",
+      "Apply for pregnancy allowance 2 months before your leave starts",
+      "Apply for parental allowance after the child is born",
+      "Coordinate with your employer about leave periods"
+    ],
+    "tips": [
+      "Both parents should apply for their own days",
+      "You can take days part-time alongside reduced work",
+      "Plan together which parent takes which periods",
+      "Unused transferable days (63) expire if not used"
+    ]
+  },
+  "work_during_benefit": {
+    "partial_benefit": "Can work part-time and receive partial (50%) benefit",
+    "full_benefit": "Cannot work during days when receiving full benefit",
+    "employer_pays": "Some employers pay full salary during leave (collective agreements vary)"
+  },
+  "related_benefits": [
+    "lapsilisa",
+    "kotihoidontuki",
+    "asumistuki"
+  ],
+  "last_updated": "2025-01-15",
+  "source_urls": [
+    "https://www.kela.fi/vanhempainpaivarahat",
+    "https://www.kela.fi/parental-allowances"
+  ]
+}

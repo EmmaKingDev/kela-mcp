@@ -1,0 +1,91 @@
+{
+  "name_fi": "Yleinen asumistuki",
+  "name_en": "General housing allowance",
+  "category": "housing",
+  "description": "Financial support to help cover housing costs. Available to low-income households renting or owning their home in Finland.",
+  "keywords": [
+    "asumistuki",
+    "housing",
+    "rent",
+    "vuokra",
+    "asuminen",
+    "housing allowance",
+    "housing benefit",
+    "asunto"
+  ],
+  "eligibility": {
+    "requirements": [
+      "You live permanently in Finland",
+      "You have housing costs (rent, maintenance charges, or mortgage interest)",
+      "Your income is below the limit for your household size and municipality",
+      "You are 18 or older (with some exceptions)"
+    ],
+    "exclusions": [
+      "Pensioners (apply for pensioner housing allowance instead)",
+      "Students living alone (apply for student housing supplement instead, if eligible)"
+    ],
+    "min_age": 18,
+    "income_limits": {
+      "max_monthly": 3000,
+      "notes": "Varies by household size and municipality. This is an approximate upper limit."
+    },
+    "residence_requirement": "Must live permanently in Finland"
+  },
+  "amounts": {
+    "base": 0,
+    "max": 698,
+    "calculation_method": "80% of (eligible housing costs - deductible). Deductible depends on income and household size.",
+    "examples": [
+      {
+        "scenario": "Single person, Helsinki, €600 rent, €1500 income",
+        "estimated_amount": "€200-300/month"
+      },
+      {
+        "scenario": "Couple, Oulu, €800 rent, €2500 combined income",
+        "estimated_amount": "€150-250/month"
+      }
+    ]
+  },
+  "duration": {
+    "review_period_months": 12,
+    "notes": "Reviewed annually. Report changes in income or circumstances."
+  },
+  "application": {
+    "forms": ["AT1"],
+    "documents_needed": [
+      "Rental agreement or proof of housing costs",
+      "Proof of income (payslips, tax decision)",
+      "Bank statements if self-employed"
+    ],
+    "where_to_apply": "OmaKela (online) or Kela office",
+    "processing_time_days": 14,
+    "steps": [
+      "Gather your rental agreement and income documents",
+      "Log in to OmaKela at kela.fi",
+      "Select 'Housing allowance' application",
+      "Fill in household information and housing costs",
+      "Attach required documents",
+      "Submit application"
+    ],
+    "tips": [
+      "Apply as soon as you move - allowance starts from application month",
+      "Report income changes within 2 weeks",
+      "Use Kela's calculator to estimate your allowance before applying"
+    ]
+  },
+  "municipality_groups": {
+    "group_1": ["Helsinki", "Espoo", "Vantaa", "Kauniainen"],
+    "group_2": ["Tampere", "Turku", "Oulu", "Jyväskylä", "Kuopio", "Lahti"],
+    "group_3": ["Other municipalities"],
+    "notes": "Maximum eligible housing costs vary by group. Group 1 (Helsinki area) has highest limits."
+  },
+  "related_benefits": [
+    "opintotuki",
+    "toimeentulotuki"
+  ],
+  "last_updated": "2025-01-15",
+  "source_urls": [
+    "https://www.kela.fi/housing-allowance",
+    "https://www.kela.fi/asumistuki"
+  ]
+}

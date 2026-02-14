@@ -1,0 +1,118 @@
+{
+  "name_fi": "Toimeentulotuki",
+  "name_en": "Social assistance (income support)",
+  "category": "social_assistance",
+  "description": "Last-resort financial assistance for individuals and families who cannot cover their basic living expenses through other means. Ensures everyone can meet their essential needs.",
+  "keywords": [
+    "toimeentulotuki",
+    "social assistance",
+    "income support",
+    "perustoimeentulotuki",
+    "sosiaaliturva",
+    "basic needs",
+    "welfare",
+    "minimum income",
+    "last resort",
+    "emergency aid"
+  ],
+  "eligibility": {
+    "requirements": [
+      "You live in Finland",
+      "Your income and assets are insufficient to cover basic living costs",
+      "You have applied for all other benefits you may be entitled to",
+      "You are in genuine financial need"
+    ],
+    "exclusions": [
+      "Those with sufficient income or assets",
+      "Those who have not applied for primary benefits first"
+    ],
+    "means_tested": true,
+    "asset_limits": {
+      "notes": "Savings over €2000 (single) or €4000 (family) may affect eligibility. Primary home is usually exempt."
+    }
+  },
+  "amounts": {
+    "base": 598.99,
+    "basic_amount_single": 598.99,
+    "basic_amount_couple": 508.14,
+    "basic_amount_child": {
+      "under_10": 312.08,
+      "10_to_17": 351.09
+    },
+    "calculation_method": "Basic amount - income = social assistance. Covers food, clothing, personal hygiene, local transport, phone, hobbies.",
+    "additional_costs_covered": [
+      "Housing costs (rent, water, heating)",
+      "Electricity",
+      "Home insurance",
+      "Healthcare costs (with limitations)",
+      "Childcare fees"
+    ],
+    "examples": [
+      {
+        "scenario": "Single person, rent €600, no income",
+        "estimated_monthly": "€598.99 basic + €600 housing = ~€1200"
+      },
+      {
+        "scenario": "Couple with 2 children, rent €900",
+        "estimated_monthly": "~€2500 (basic amounts + housing)"
+      }
+    ]
+  },
+  "types_of_support": {
+    "basic_social_assistance": {
+      "provider": "Kela",
+      "covers": "Basic living costs and housing"
+    },
+    "supplementary_social_assistance": {
+      "provider": "Municipality (social services)",
+      "covers": "Special circumstances, deposits, unexpected expenses"
+    },
+    "preventive_social_assistance": {
+      "provider": "Municipality",
+      "covers": "Crisis situations, preventing long-term problems"
+    }
+  },
+  "application": {
+    "forms": ["TO1"],
+    "documents_needed": [
+      "Bank statements (all accounts, last 2 months)",
+      "Rental agreement",
+      "Proof of all income (benefits, salary)",
+      "Bills for housing costs (rent, electricity, water)"
+    ],
+    "where_to_apply": "OmaKela (online) for basic social assistance",
+    "processing_time_days": 7,
+    "steps": [
+      "First, apply for ALL other benefits you might be entitled to (unemployment, housing allowance, etc.)",
+      "Gather bank statements and bills",
+      "Apply through OmaKela for basic social assistance",
+      "Attach all required documents",
+      "For supplementary assistance, contact municipal social services"
+    ],
+    "tips": [
+      "Apply for primary benefits FIRST - social assistance is last resort",
+      "Decisions are made monthly - reapply each month if needed",
+      "Be honest about all income and assets",
+      "If urgent, you can request expedited processing"
+    ]
+  },
+  "duration": {
+    "review_period": "Monthly (need to reapply or verify situation)",
+    "notes": "No fixed limit, but situation reviewed regularly"
+  },
+  "obligations": {
+    "job_seeking": "Must actively seek work if able to work",
+    "accepting_offers": "Must accept suitable job offers or training",
+    "sanctions": "Benefit can be reduced if obligations not met"
+  },
+  "related_benefits": [
+    "asumistuki",
+    "tyottomyysturva",
+    "opintotuki"
+  ],
+  "last_updated": "2025-01-15",
+  "source_urls": [
+    "https://www.kela.fi/toimeentulotuki",
+    "https://www.kela.fi/social-assistance"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "name_fi": "Sairauspäiväraha",
+  "name_en": "Sickness allowance",
+  "category": "health",
+  "description": "Compensation for loss of income when you are unable to work due to illness. Provides financial support during sick leave.",
+  "keywords": [
+    "sairauspäiväraha",
+    "sickness",
+    "sick leave",
+    "illness",
+    "sairaus",
+    "sairausloma",
+    "sick pay",
+    "disability",
+    "työkyvyttömyys"
+  ],
+  "eligibility": {
+    "requirements": [
+      "You are aged 16-67",
+      "You are unable to work due to illness (confirmed by doctor)",
+      "You have been employed or self-employed in Finland",
+      "You have a doctor's certificate (medical statement)"
+    ],
+    "exclusions": [
+      "First 9 days of illness (waiting period - employer usually pays)",
+      "If receiving other full compensation (e.g., rehabilitation allowance)",
+      "Under 16 or over 67 years old"
+    ],
+    "min_age": 16,
+    "max_age": 67,
+    "waiting_period_days": 9,
+    "notes": "Waiting period includes the day you become ill + 9 following weekdays"
+  },
+  "amounts": {
+    "base": 30.71,
+    "max": 180,
+    "calculation_method": "Based on your annual income. Approximately 70% of daily earnings up to a ceiling.",
+    "minimum_daily": 30.71,
+    "examples": [
+      {
+        "scenario": "Annual income €30,000",
+        "estimated_daily": "€70/day"
+      },
+      {
+        "scenario": "Annual income €50,000",
+        "estimated_daily": "€110/day"
+      }
+    ]
+  },
+  "duration": {
+    "max_days": 300,
+    "notes": "Maximum 300 weekdays (about 1 year). After this, may transition to rehabilitation or disability pension."
+  },
+  "application": {
+    "forms": ["SV8"],
+    "documents_needed": [
+      "Medical certificate (sairauslomatodistus) from your doctor",
+      "Employer's statement on sick leave and pay",
+      "Income information (usually retrieved automatically)"
+    ],
+    "where_to_apply": "OmaKela (online) or Kela office",
+    "processing_time_days": 14,
+    "steps": [
+      "See a doctor and get a medical certificate",
+      "Notify your employer of sick leave",
+      "Wait until employer's sick pay period ends (usually 9 days)",
+      "Apply for sickness allowance through OmaKela",
+      "Attach medical certificate",
+      "Submit application"
+    ],
+    "tips": [
+      "Apply within 2 months of when you want payments to start",
+      "Keep your medical certificates - you need ongoing documentation",
+      "Employer can apply on your behalf in some cases"
+    ]
+  },
+  "employer_role": {
+    "sick_pay_period": "Employer typically pays first 9 days (varies by collective agreement)",
+    "kela_pays_employer": "If employer continues paying, Kela may reimburse employer directly"
+  },
+  "related_benefits": [
+    "kuntoutustuki",
+    "tyokyvyttomyyselake"
+  ],
+  "last_updated": "2025-01-15",
+  "source_urls": [
+    "https://www.kela.fi/sairauspaivaraha",
+    "https://www.kela.fi/sickness-allowance"
+  ]
+}

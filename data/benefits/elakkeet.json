@@ -1,0 +1,119 @@
+{
+  "name_fi": "Eläkkeet (Kelan eläkkeet)",
+  "name_en": "Pensions (Kela pensions)",
+  "category": "pension",
+  "description": "Kela provides national pensions and guarantee pensions for residents of Finland whose earnings-related pension is small or nonexistent. This ensures a minimum income in retirement or disability.",
+  "keywords": [
+    "eläke",
+    "pension",
+    "kansaneläke",
+    "national pension",
+    "takuueläke",
+    "guarantee pension",
+    "vanhuuseläke",
+    "retirement",
+    "työkyvyttömyyseläke",
+    "disability pension"
+  ],
+  "eligibility": {
+    "requirements": [
+      "You have lived in Finland for at least 3 years after age 16",
+      "You are 65+ (old-age pension) or permanently unable to work (disability pension)",
+      "Your earnings-related pension is below certain limits (for national/guarantee pension)"
+    ],
+    "exclusions": [
+      "Those with high earnings-related pensions (national pension is reduced)",
+      "Those who have not lived in Finland long enough"
+    ],
+    "min_age": {
+      "old_age_pension": 65,
+      "disability_pension": 16
+    },
+    "residence_requirement": "3 years in Finland after age 16"
+  },
+  "pension_types": {
+    "national_pension": {
+      "name_fi": "Kansaneläke",
+      "description": "For those with small or no earnings-related pension",
+      "full_amount_single": 775.70,
+      "full_amount_married": 692.54,
+      "requires": "40 years of residence for full amount",
+      "notes": "Reduced if you have earnings-related pension"
+    },
+    "guarantee_pension": {
+      "name_fi": "Takuueläke",
+      "description": "Ensures minimum total pension for all residents",
+      "amount": 976.59,
+      "notes": "Tops up your total pension to this minimum level"
+    },
+    "disability_pension": {
+      "name_fi": "Työkyvyttömyyseläke",
+      "description": "For those permanently unable to work due to illness/injury",
+      "amounts": "Same as old-age pension rates",
+      "requirement": "Permanent incapacity (vs temporary = kuntoutustuki)"
+    }
+  },
+  "amounts": {
+    "base": 775.70,
+    "national_pension_full_single": 775.70,
+    "national_pension_full_couple": 692.54,
+    "guarantee_pension_minimum": 976.59,
+    "calculation_method": "National pension is reduced by 50% of earnings-related pension. Guarantee pension tops up to minimum.",
+    "examples": [
+      {
+        "scenario": "No earnings-related pension",
+        "estimated_monthly": "€976.59 (guarantee pension)"
+      },
+      {
+        "scenario": "€500 earnings-related pension",
+        "estimated_monthly": "€500 + ~€525 national pension = ~€1025"
+      },
+      {
+        "scenario": "€1500+ earnings-related pension",
+        "estimated_monthly": "No Kela pension (earnings pension is high enough)"
+      }
+    ]
+  },
+  "application": {
+    "forms": ["E100", "E207"],
+    "documents_needed": [
+      "Personal information",
+      "Bank account details",
+      "Information about residence history",
+      "Medical certificates (for disability pension)"
+    ],
+    "where_to_apply": "OmaKela (online) or Kela office",
+    "processing_time_days": 30,
+    "steps": [
+      "Apply about 1-2 months before you want pension to start",
+      "Kela checks your earnings-related pension automatically",
+      "Submit application through OmaKela",
+      "For disability pension: include medical statements"
+    ],
+    "tips": [
+      "Apply even if you're unsure about eligibility - Kela will calculate",
+      "Earnings-related pension info is retrieved automatically",
+      "You can get a preliminary calculation from Kela",
+      "Remember to apply for housing allowance for pensioners if eligible"
+    ]
+  },
+  "retirement_age": {
+    "current": 65,
+    "notes": "Can be 63-68 depending on birth year and pension type. Check your personal retirement age."
+  },
+  "other_kela_pension_benefits": {
+    "housing_allowance_pensioners": "Separate housing support for pensioners",
+    "care_allowance_pensioners": "For pensioners who need help with daily activities",
+    "front_veteran_supplements": "Additional support for war veterans"
+  },
+  "related_benefits": [
+    "asumistuki",
+    "elakelisä",
+    "hoitotuki"
+  ],
+  "last_updated": "2025-01-15",
+  "source_urls": [
+    "https://www.kela.fi/elakkeet",
+    "https://www.kela.fi/pensions"
+  ]
+}

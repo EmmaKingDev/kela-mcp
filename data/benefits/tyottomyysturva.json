@@ -1,0 +1,114 @@
+{
+  "name_fi": "Työttömyysturva (Kela)",
+  "name_en": "Unemployment benefit (basic)",
+  "category": "unemployment",
+  "description": "Basic unemployment allowance and labor market subsidy for unemployed job seekers who are not eligible for earnings-related unemployment benefit from an unemployment fund.",
+  "keywords": [
+    "työttömyysturva",
+    "työttömyys",
+    "unemployment",
+    "työtön",
+    "peruspäiväraha",
+    "työmarkkinatuki",
+    "job seeker",
+    "työnhakija",
+    "ansiosidonnainen",
+    "labor market subsidy"
+  ],
+  "eligibility": {
+    "requirements": [
+      "You are aged 17-64",
+      "You are registered as a job seeker with TE Office (työ- ja elinkeinotoimisto)",
+      "You are available for full-time work",
+      "You are actively seeking employment",
+      "You live in Finland"
+    ],
+    "exclusions": [
+      "Full-time students (some exceptions apply)",
+      "Those receiving other full income support",
+      "Those who have not registered with TE Office"
+    ],
+    "min_age": 17,
+    "max_age": 64,
+    "requires_unemployed": true,
+    "work_history_requirement": {
+      "basic_allowance": "26 weeks of work in the past 28 months",
+      "labor_market_subsidy": "No work history requirement"
+    }
+  },
+  "amounts": {
+    "base": 37.21,
+    "basic_daily_allowance": 37.21,
+    "labor_market_subsidy": 37.21,
+    "child_increase": {
+      "one_child": 5.84,
+      "two_children": 8.57,
+      "three_or_more": 11.05
+    },
+    "calculation_method": "Flat daily rate paid for 5 days per week. Child increases added per child.",
+    "max": 53.26,
+    "examples": [
+      {
+        "scenario": "Single person, no children",
+        "estimated_monthly": "€800/month (37.21 × ~21.5 days)"
+      },
+      {
+        "scenario": "Parent with 2 children",
+        "estimated_monthly": "€985/month"
+      }
+    ]
+  },
+  "duration": {
+    "basic_allowance_max_days": 300,
+    "labor_market_subsidy": "No time limit",
+    "notes": "Basic allowance limited to 300/400 days depending on work history. Labor market subsidy continues as long as eligible."
+  },
+  "application": {
+    "forms": ["TT1"],
+    "documents_needed": [
+      "Registration as job seeker at TE Office",
+      "Employment certificates from previous employers",
+      "Proof of termination of employment",
+      "Income information"
+    ],
+    "where_to_apply": "OmaKela (online) after registering with TE Office",
+    "processing_time_days": 21,
+    "steps": [
+      "Register as a job seeker at TE Office (te-palvelut.fi) on your first day of unemployment",
+      "Wait for TE Office statement on your eligibility",
+      "Apply for unemployment benefit through OmaKela",
+      "Attach required documents",
+      "Continue reporting to TE Office as required"
+    ],
+    "tips": [
+      "Register with TE Office on the FIRST day of unemployment - delays affect payment start",
+      "Keep a record of your job applications",
+      "Report any work or income immediately",
+      "Attend all TE Office appointments to avoid sanctions"
+    ]
+  },
+  "types_of_support": {
+    "basic_allowance": {
+      "description": "For those with sufficient work history but not in unemployment fund",
+      "requirement": "26 weeks of work in past 28 months"
+    },
+    "labor_market_subsidy": {
+      "description": "For those without work history or who have exhausted basic allowance",
+      "requirement": "No work history requirement",
+      "means_tested_after_waiting": "After 180 days, parents' income may affect if living with them"
+    }
+  },
+  "waiting_period": {
+    "days": 5,
+    "notes": "5-day waiting period before payments begin (no payment for first week)"
+  },
+  "related_benefits": [
+    "asumistuki",
+    "toimeentulotuki"
+  ],
+  "last_updated": "2025-01-15",
+  "source_urls": [
+    "https://www.kela.fi/tyottomyysturva",
+    "https://www.kela.fi/unemployment"
+  ]
+}
